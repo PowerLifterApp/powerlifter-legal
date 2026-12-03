@@ -36,7 +36,7 @@ Link: getting-started.html#what-happens-the-first-time-i-open-the-app
 
 You choose how you'll use it: **Timer only** or **Workout logging**. If you pick Workout logging, two short pages follow:
 
-1. **About you:** your body weight (kg or lb), and whether Powerlifter may read Apple Health and your calendars. Each has an **Allow** button. Leave one alone and tap **Continue** to skip it; you can turn Health on later under **Data controls → Body weight & Health**, and Calendars under **Treatment calendars**. Skipping never blocks the rest.
+1. **About you:** your body weight (kg or lb), whether Powerlifter may read Apple Health (a weight you type is saved to Health) and your calendars, and whether to keep the screen on while you log. Health and Calendars each have an **Allow** button. Leave one alone and tap **Continue** to skip it; you can turn Health on later under **Data controls → Body weight & Health**, Calendars under **Treatment calendars**, and the screen under **Keep the screen on**. Skipping never blocks the rest.
 2. **Bars:** tick the bars your gym has. The straight bar is always on. Powerlifter then makes ready-to-use setups for the main lifts on those bars.
 
 **Skip and use every bar** adds every bar and skips the questions.
@@ -71,11 +71,9 @@ Tap the **gear** at the top left of Home, Progress or Library, then **Help**. It
 ### Can I ask Siri how to do something in Powerlifter?
 Link: getting-started.html#can-i-ask-siri-how-to-do-something-in-powerlifter
 
-Yes. First turn Siri on for Powerlifter: tap **Turn on** on the line at the bottom of Help (the Help row in the gear menu at the top left), or **Data controls → Siri → Enable Siri integration**, and choose Allow. If you chose Don't Allow before, that row becomes **Turn on Siri in Settings**, which opens Powerlifter's page in Settings. Then say **"Ask Powerlifter how do I log bar speed"**, or swap in what you want to do. Siri reads a short answer and shows a card with the steps and an **Open in Powerlifter** button that takes you to the full answer here.
+Not at the moment. Siri controls the timer only: start, pause, resume, skip, stop, and how much time is left. Say the command and then **in Powerlifter**, like "Pause the timer in Powerlifter". To turn Siri on, go to **Data controls → Siri → Enable Siri integration** and choose Allow.
 
-You can also say **"Ask Powerlifter a question"**. Siri asks what you want to know, then looks it up. If there's no answer for it, Siri says so and Help opens with your words in the search field.
-
-Siri only reads Powerlifter's own written answers. Nothing is made up. The answers are built into the app, and nothing is sent to us. It can't answer questions about your own training numbers.
+For how-to answers, open **Help** from the gear at the top left and search.
 
 ### How do I switch between kilograms and pounds?
 Link: getting-started.html#how-do-i-switch-between-kilograms-and-pounds
@@ -178,6 +176,13 @@ Log only the weight you add (or take off with assistance). The lift shows it as 
 Link: logging-a-workout.html#how-do-i-finish-a-workout
 
 Tap **Finish** in the logger. If you close the logger instead, the workout stays in progress and Home shows a card with **Open** and **Finish**. A workout that's under 15 minutes, with a set still to log or nothing logged, asks whether to save or discard it.
+
+### Can the screen stay on while I log?
+Link: logging-a-workout.html#can-the-screen-stay-on-while-i-log
+
+Yes. Turn on **Data controls → Keep the screen on** (under Training). It is off until you turn it on.
+
+While a started workout is open in the logger, your iPhone stays lit, so you don't have to unlock it between attempts. In a pocket or face down, the screen goes dark and ignores touches. The side button still locks it. It lets go when you leave the logger, tap **Finish**, or switch apps, and after **15 minutes** with nothing logged; your next set holds it again. A planned workout holds once you tap **Start**.
 
 ### How do I find an old workout?
 Link: logging-a-workout.html#how-do-i-find-an-old-workout
@@ -534,15 +539,15 @@ Link: apple-health.html#what-does-powerlifter-write-to-apple-health
 
 Two things, and only if you allow them:
 
-- **A body weight you type.** A weigh-in, **Body weight & Health** or a meet weigh-in saves it to Health for that day. Save again that day and yours is replaced. **Remove this weigh-in** deletes it. A number that came from Health is never written back, and weights from your scale or other apps are never changed.
+- **A body weight you type.** **Weigh in** (from Home or **Body weight & Health**) or a meet weigh-in saves it to Health for that day. Save again that day and yours is replaced. **Remove this weigh-in** deletes it. A number that came from Health is never written back, and weights from your scale or other apps are never changed.
 - **Workouts.** With Record in Fitness on, a Strength workout with heart rate, active energy and your effort rating.
 
 ### I said no to Health. How do I turn it on?
 Link: apple-health.html#i-said-no-to-health-how-do-i-turn-it-on
 
-iPhone apps can't change this themselves: iOS asks once, and after that only the Health app can. In the Health app, go to **Sharing → Apps → Powerlifter** and turn on what you want. Then use **Read Apple Health** in **Data controls → Body weight & Health**.
+iPhone apps can't change this themselves: iOS asks once, and after that only the Health app can. In the Health app, go to **Sharing → Apps → Powerlifter** and turn on what you want. Then tap **Update** in **Data controls → Body weight & Health**.
 
-**Data controls → Body weight & Health** shows whether weigh-ins are saved to Health (**Saving weigh-ins**: On, Off or Not asked), with **Open Health** when it is off.
+**Data controls → Body weight & Health** shows whether weigh-ins are saved to Health (**Save weigh-ins to Health**: On, Off, or **Allow** when iOS hasn't asked yet). Its **Use Apple Health** switch stops Powerlifter reading or writing your weight in Health, without changing what iOS allows (Watch workouts keep their own setting); to take the access away too, use the Health app.
 
 ### Does Powerlifter keep a body-weight history?
 Link: apple-health.html#does-powerlifter-keep-a-body-weight-history

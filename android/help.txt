@@ -2,7 +2,7 @@
 
 Powerlifter is a training log for conjugate and Westside-style powerlifting on Android. This page answers the questions people ask most.
 
-Each answer has its own address: https://powerlifterapp.github.io/powerlifter-legal/android/ followed by the path on its Link line.
+Each answer has its own address: https://powerlifterapp.github.io/android/ followed by the path on its Link line.
 To reach a person: powerlifterapp@mail.grokbot.com, with the subject "Powerlifter Help (Android)".
 
 ## Your first workout

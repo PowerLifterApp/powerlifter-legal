@@ -4,12 +4,13 @@
 
 ## iPhone and Apple Watch
 
-- [Every answer, as plain text](https://powerlifterapp.github.io/powerlifter-legal/ios/help.txt): each answer carries the path of its own page under https://powerlifterapp.github.io/powerlifter-legal/ios/
-- [Help home](https://powerlifterapp.github.io/powerlifter-legal/ios/)
-- [Privacy policy](https://powerlifterapp.github.io/powerlifter-legal/privacy.html)
+- [Every answer, as plain text](https://powerlifterapp.github.io/ios/help.txt): each answer carries the path of its own page under https://powerlifterapp.github.io/ios/
+- [Help home](https://powerlifterapp.github.io/ios/)
+- [Privacy policy](https://powerlifterapp.github.io/privacy.html)
+- [Why Powerlifter](https://powerlifterapp.github.io/ios/why.txt): what the app is and what it leaves out
 
 ## Android
 
-- [Every answer, as plain text](https://powerlifterapp.github.io/powerlifter-legal/android/help.txt): each answer carries the path of its own page under https://powerlifterapp.github.io/powerlifter-legal/android/
-- [Help home](https://powerlifterapp.github.io/powerlifter-legal/android/)
-- [Privacy policy](https://powerlifterapp.github.io/powerlifter-legal/privacy-android.html)
+- [Every answer, as plain text](https://powerlifterapp.github.io/android/help.txt): each answer carries the path of its own page under https://powerlifterapp.github.io/android/
+- [Help home](https://powerlifterapp.github.io/android/)
+- [Privacy policy](https://powerlifterapp.github.io/privacy-android.html)

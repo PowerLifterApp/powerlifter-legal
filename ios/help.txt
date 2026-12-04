@@ -2,7 +2,7 @@
 
 Powerlifter is a training log for conjugate and Westside-style powerlifting on iPhone, with an Apple Watch companion. This page answers the questions people ask most.
 
-Each answer has its own address: https://powerlifterapp.github.io/powerlifter-legal/ios/ followed by the path on its Link line.
+Each answer has its own address: https://powerlifterapp.github.io/ios/ followed by the path on its Link line.
 To reach a person: powerlifterapp@mail.grokbot.com, with the subject "Powerlifter Help (iPhone)".
 
 ## Your first workout
